@@ -1,6 +1,6 @@
 cask "upstager" do
-  version "0.2.0"
-  sha256 "e33338b014bd4a89c1cef659ac56fc4c21f413def2966d81bb9013d0d5f747ad"
+  version "0.2.1"
+  sha256 "55188aeace14cdea83ea47564e5f11e0e1187c10b787d6c2747a35b53203027f"
 
   url "https://github.com/jhammond045/upstager/releases/download/v#{version}/Upstager-#{version}.zip"
   name "Upstager"
